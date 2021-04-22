@@ -8,6 +8,6 @@
 
 [Programming the RMAD nodes](https://workspace.circuitmaker.com/Projects/Details/Yme-Kvistedal-2/Realtime-Microseismic-Avalanch-Detection-Programmer)
 
-[Configure Advantech BB Spectre gateway for RMAD](https://github.com/RMAD-NGI/RMAD-backend-for-roads/wiki/Configure-Advantech-BB-Spectre-gateway-for-RMAD)
-
 [Configure Advantech BB SmartSwarm 342 gateway for RMAD](https://github.com/RMAD-NGI/RMAD-backend-for-roads/wiki/Configure-Advantech-BB-SmartSwarm-342-gateway-for-RMAD)
+
+[Configure Advantech BB Spectre gateway for RMAD](https://github.com/RMAD-NGI/RMAD-backend-for-roads/wiki/Configure-Advantech-BB-Spectre-gateway-for-RMAD)
