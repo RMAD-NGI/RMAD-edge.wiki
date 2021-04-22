@@ -2,7 +2,7 @@
 
 [RMAD hardware for mass-production (rev6)](https://circuitmaker.com/Projects/Details/Yme-Kvistedal-2/Realtime-Microseismic-Avalanch-Detection-rev6)
 
-[RMAD hardware for production (rev5B)](https://circuitmaker.com/Projects/Details/Yme-Kvistedal-2/Realtime-Microseismic-Avalanch-Detection-rev5B)
+[RMAD hardware for production (rev5)](https://circuitmaker.com/Projects/Details/Yme-Kvistedal-2/Realtime-Microseismic-Avalanch-Detection-rev5B)
 
 [RMAD hardware for prototyping (rev4)](https://workspace.circuitmaker.com/Projects/Details/Yme-Kvistedal-2/Realtime-Microseismic-Avalanch-Detection-rev4)
 
