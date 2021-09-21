@@ -1,6 +1,6 @@
-All communication between the RMAD nodes and the RMAD backend use the SmartmeshIP protocol. This protocol is documented in the [SmartMesh_IP_Mote_Serial_API_Guide](http://www.analog.com/media/en/reference-design-documentation/design-notes/SmartMesh_IP_Mote_Serial_API_Guide.pdf) and the [SmartMesh_IP_Manager_Serial_API_Guide](http://www.analog.com/media/en/reference-design-documentation/design-notes/smartmesh_ip_embedded_manager_api_guide.pdf).
+All communication between the RMAD-edge nodes and the RMAD backend use the SmartmeshIP protocol. This protocol is documented in the [SmartMesh_IP_Mote_Serial_API_Guide](http://www.analog.com/media/en/reference-design-documentation/design-notes/SmartMesh_IP_Mote_Serial_API_Guide.pdf) and the [SmartMesh_IP_Manager_Serial_API_Guide](http://www.analog.com/media/en/reference-design-documentation/design-notes/smartmesh_ip_embedded_manager_api_guide.pdf).
 
-This document describes the payloads of the different types of data packets used by RMAD. All datatypes are little-endian.
+This document describes the payloads of the different types of data packets used by RMAD-edge. Previous versions of the RMAD software uses different pacage formates, and RMAD-edge is thus not compatible with the old backend software for roads and railways. RMAD-edge is designed to work in combination with the RMAD-gateway for NodeRED. All datatypes are little-endian.
 
 EFM32 to backend messages are issued by the EFM32 using the Mote API sendTo() function, and received by the Backend as a data() notification from the Manager API. 
 
