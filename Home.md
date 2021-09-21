@@ -10,4 +10,4 @@
 
 [Configure Advantech BB SmartSwarm 342 gateway for RMAD](https://github.com/RMAD-NGI/RMAD-edge/wiki/Configure-Advantech-BB-SmartSwarm-342-gateway-for-RMAD)
 
-[Configure Advantech BB Spectre gateway for RMAD](https://github.com/RMAD-NGI/RMAD-edge/wiki/Configure-Advantech-BB-Spectre-gateway-for-RMAD)
+[Configure VManager gateway for RMAD](https://github.com/RMAD-NGI/RMAD-edge/wiki/Configure-VManager-gateway-for-RMAD)
