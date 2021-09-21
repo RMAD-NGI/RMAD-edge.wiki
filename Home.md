@@ -1,4 +1,4 @@
-[RMAD communication protocol between Nodes and Backend](https://github.com/RMAD-NGI/RMAD-edge/wiki/RMAD-communication-between-Nodes-and-Backend)
+[RMAD communication protocol between Nodes and Backend](https://github.com/RMAD-NGI/RMAD-edge/wiki/RMAD-edge-communication-between-Nodes-and-Backend)
 
 [RMAD hardware for mass-production (rev6)](https://circuitmaker.com/Projects/Details/Yme-Kvistedal-2/Realtime-Microseismic-Avalanch-Detection-rev6)
 
