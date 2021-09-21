@@ -52,7 +52,6 @@ Modified in RMAD-EDGE-SW8
 
 
 ### Recent event – (OMSG_LOGGINGSTOPPED)
-Used by RMAD-geophone, RMAD-railway, RMAD-infrasound and RMAD-edge
 
 |Parameter|	Type|	Value|	Description|
 |:-------|:-------|:-------|:-------|
@@ -65,7 +64,6 @@ Used by RMAD-geophone, RMAD-railway, RMAD-infrasound and RMAD-edge
 
 
 ### Get processing parameters - (OMSG_PARS)
-Used by RMAD-geophone, RMAD-railway, RMAD-infrasound and RMAD-edge
 
 |Parameter|Type|Default Value|Description|
 |:-------|:-------|:-------|:-------|
@@ -90,7 +88,6 @@ Used by RMAD-geophone, RMAD-railway, RMAD-infrasound and RMAD-edge
 
 
 ### Get raw data (OMSG_DATA)
-Used by RMAD-geophone, RMAD-railway and RMAD-edge
 
 |Parameter	|Type	|Value	|Description|
 |:-------|:-------|:-------|:-------|
@@ -102,71 +99,10 @@ Used by RMAD-geophone, RMAD-railway and RMAD-edge
 |Samples ()	|uint16 ()	||Array of sample values (binary)|
 
 
-
-
-
 ## EFM32 to Backend - discontiniued:
 
-
-### _EFM32 Status - (OMSG_SYSTEMSTATUS)_  
-_Discontinued, replaced with AUX data._
-
-### _List of data in Flash - (OMSG_DATALIST)_  
-_Discontinued_
-
-### Logger Active – (OMSG_LOGGINGSTARTED)
-_Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_ _Discontinued in RMAD-EDGE-SW8
-
-|Parameter|Type|Value|Description|
-|:-------|:-------|:-------|:-------|
-|Packet ID|uint8|0x02|Notification that logging has started|
-
-### AUX data - (OMSG_AUX)
-_Used by RMAD-geophone, RMAD-repeter, RMAD-railway, RMAD-infrasound and RMAD-EDGE-SW7
-
-|Parameter	|Type	|Value	|Description|
-|:-------|:-------|:-------|:-------|
-|Packet ID|uint8|0x07|Periodically reported EFM32 status and auxiliary sensor data|
-|System|uint8||BIN(0-3) Logger type, BIN(4-7) Software version|
-|Revision|uint8||BIN(0-3) Hardware revision, BIN(4-7) Radio type|
-|State|uint8||BIN0 - Charge enabled, BIN1 - Fastcharge, BIN2 - ACMP0 out, BIN3 - ACMP1 out, BIN4 - vddref|
-|Battery|uint16||Lithium-ion battery voltage (DIV3 – 0,69)|
-|Temperature|int16||EFM32 temperature in C (x100)|
-|is_signed_int|uint8||Binary mapping of AUX data types|
-|AUX ()|uint16/int16 ()||Array of AUX sensor values (binary)|
-
-### Event SVV  - (OMSG_AVALANCHE)
-_Used by RMAD-geophone_ Discontinued in RMAD-EDGE-SW8 - replaced by OMSG_EVENT
-
-|Parameter|Type|Value|Description|
-|:-------|:-------|:-------|:-------|
-|Packet ID|uint8|0x00|Real-time processing of last 200 samples|
-|Seconds|uint64||SmartmeshIP timestamp - calculated (SPS=215)|
-|Microseconds|uint32||SmartmeshIP timestamp – calculated (SPS=215)|
-|Limit Flagg|uint8||Binary mapping of channels exceeding std limit|
-|G1 std|single precision||Standard deviation geophone channel 1|
-|G2 std|single precision||Standard deviation geophone channel 2|
-|G3 std|single precision||Standard deviation geophone channel 3|
-|G4 std|single precision||Standard deviation geophone channel 4|
-|G1 max|uint16||Maximum value geophone channel 1|
-|G2 max|uint16||Maximum value geophone channel 2|
-|G3 max|uint16||Maximum value geophone channel 3|
-|G4 max|uint16||Maximum value geophone channel 4|
-|G1 min|uint16||Minimum value geophone channel 1|
-|G2 min|uint16||Minimum value geophone channel 2|
-|G3 min|uint16||Minimum value geophone channel 3|
-|G4 min|uint16||Minimum value geophone channel 4|
-|G1 maxS|uint16||Maximum sample geophone channel 1|
-|G2 maxS|uint16||Maximum sample geophone channel 2|
-|G3 maxS|uint16||Maximum sample geophone channel 3|
-|G4 maxS|uint16||Maximum sample geophone channel 4|
-|G1 minS|uint16||Minimum sample geophone channel 1|
-|G2 minS|uint16||Minimum sample geophone channel 2|
-|G3 minS|uint16||Minimum sample geophone channel 3|
-|G4 minS|uint16||Minimum sample geophone channel 4|
-
 ### Event JBV - (OMSG_AVALANCHE_JBV)
-_Used by RMAD-railway_and RMAD-EDGE-SW7 _Discontinued in RMAD-EDGE-SW8 - replaced by OMSG_EVENT
+Discontinued in RMAD-EDGE-SW8 - replaced by OMSG_EVENT
 
 |Parameter|Type|Value|Description|
 |:-------|:-------|:-------|:-------|
@@ -193,73 +129,27 @@ _Used by RMAD-railway_and RMAD-EDGE-SW7 _Discontinued in RMAD-EDGE-SW8 - replace
 |Microseconds|uint32||SmartmeshIP trigg_timestamp – TIMEn at start - new in sw7|
 
 
-### Event JBV diff - (OMSG_AVALANCHE_DIFF)
-_Used by RMAD-infrasound_ Discontinued in RMAD-EDGE
-
-|Parameter	|Type	|Value	|Description|
-|:-------|:-------|:-------|:-------|
-|Packet ID	|uint8	|0x09	|Real-time processing of last 400 samples|
-|Seconds	|uint64		||SmartmeshIP timestamp - calculated (SPS=430)|
-|Microseconds	|uint32		||SmartmeshIP timestamp - calculated (SPS=430)|
-|Limit Flagg	|uint8		||Binary mapping of channels exceeding std limit|
-|G1 std	|single precision		||Standard deviation infrasound channel 1|
-|G2 std	|single precision		||Standard deviation infrasound channel 2|
-|G1 max	|int16		||Maximum value infrasound channel 1|
-|G2 max	|int16		||Maximum value infrasound channel 2|
-|G1 min	|int16		||Minimum value infrasound channel 1|
-|G2 min	|int16		||Minimum value infrasound channel 2|
-|G1 maxS	|uint16		||Maximum sample infrasound channel 1|
-|G2 maxS	|uint16		||Maximum sample infrasound channel 2|
-|G1 minS	|uint16		||Minimum sample infrasound channel 1|
-|G2 minS	|uint16		||Minimum sample infrasound channel 2|
-|G1 mean	|single precision		||Mean value infrasound channel 1|
-|G2 mean	|single precision		||Mean value infrasound channel 2|
-
-### Get raw differential data (OMSG_DATA_DIFF)
-_Used by RMAD-infrasound_ Discontinued in RMAD-EDGE
-
-|Parameter	|Type	|Value	|Description|
-|:-------|:-------|:-------|:-------|
-|Packet ID	|uint8	|0x06	|Raw differential data subset packet|
-|Flash ID	|int16		||ID of dataset in EFM32 flash memory|
-|Channels	|uint8		||Binary mapping of channels I dataset|
-|Scan start	|uint32		||First sample in packet|
-|Scan stop	|uint32		||Last sample in packet|
-|Samples ()	|int16 ()		||Array of sample values (binary)|
-
 ## Backend to EFM32
 
 ### Start logging – (IMSG_STARTLOGGING)
-_Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_
 
 |Parameter	|Type	|Value	|Description|
 |:-------|:-------|:-------|:-------|
 |Packet ID	|uint8	|0x04	|Start logging|
 
 ### Request AUX data – (IMSG_CHECKSTATUS)
-_Used by RMAD-geophone, RMAD-repeter, RMAD-railway and RMAD-infrasound_
 
 |Parameter	|Type	|Value	|Description|
 |:-------|:-------|:-------|:-------|
 |Packet ID	|uint8	|0x01	|Request for node to generate a AUX data packet|
 
-### Set AUX measurement interval – (IMSG_IMSG_AUX_INTERVAL)
-_Used by RMAD-repeter_
-
-|Parameter	|Type	|Value	|Description|
-|:-------|:-------|:-------|:-------|
-|Packet ID	|uint8	|0x0B	|Set AUX interval|
-|AUX interval	|uint16	|1-1440	|Number of minutes between AUX data packets|
-
 ### External Reboot – (IMSG_REBOOT)
-_Used by RMAD-geophone, RMAD-repeter, RMAD-railway and RMAD-infrasound_
 
 |Parameter	|Type	|Value	|Description|
 |:-------|:-------|:-------|:-------|
 |Packet ID	|uint8	|0x00	|Pull external reboot pin low|
 
 ### Request dataset (IMSG_SENDDATA)
-_Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_
 
 |Parameter	|Type	|Value	|Description|
 |:-------|:-------|:-------|:-------|
@@ -270,14 +160,12 @@ _Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_
 |ScanStop	|int32	|0x7FFFFFFF	|Last sample to download|
 
 ### Request processing parameters - (IMSG_GETPARS)
-_Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_
 
 |Parameter	|Type	|Value	|Description|
 |:-------|:-------|:-------|:-------|
 |Packet ID	|uint8	|0x05	|Request current EFM32 processing parameters|
 
 ### Set processing parameters – (IMSG_SETPARS)
-_Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_
 
 |Parameter|Type|Value/Range|Description|
 |:-------|:-------|:-------|:-------|
@@ -300,20 +188,7 @@ _Used by RMAD-geophone, RMAD-railway and RMAD-infrasound_
 |Amp trig|uint16|0-15|BIN0 – G1 preamp power on in standby. BIN1 – G2 preamp power on in standby. BIN2 – G3 preamp power on in standby. BIN3 – G4 preamp power on in standby|
 |Amp logging|uint16|0-15|BIN0 – G1 preamp power on when active. BIN1 – G2 preamp power on when active. BIN2 – G3 preamp power on when active. BIN3 – G4 preamp power on when active|
 
-### _List recorded datasets – (IMSG_LISTDATA)_ 
-_Discontinued_
 
-### _Check Mote – (IMSG_CHECKMOTE)_  
-_Discontinued_
-
-### _Reserved – (IMSG_RESERVED)_ 
-_Not in use_
- 
-### _Test secondary radio – (IMSG_CHECKBACKUPRADIO)_ 
-_Discontinued_
-
-### _Set join dutycycle (IMSG_SETJOINDUTYCYCLE)_ 
-_Discontinued_
 
 
 
