@@ -24,3 +24,7 @@
 10.install node-red flow: RMAD gateway - Vmanager script
 
 11.update all https nodes with basic authentification (dust/dust)
+
+12:Change the SmartmeshIP basebw to 1000
+
+13.Change the SmartmeshIP NetId to 1981
