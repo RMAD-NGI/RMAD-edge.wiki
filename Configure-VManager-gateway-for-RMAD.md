@@ -1,8 +1,8 @@
-1.install Oracle VM virtualbox
-2.install Oracle VM virtualbox extention for USB
-3.import VManager_2017-03-02.ova
-4.aktivate USB 3.0 and konfigurer USB filters
-5.install node.js 
+1.install Oracle VM virtualbox.
+1.install Oracle VM virtualbox extention for USB.
+1.import VManager_2017-03-02.ova.
+1.aktivate USB 3.0 and konfigurer USB filters.
+1.install node.js. 
 6.install node-red - "npm install -g --unsafe-perm node-red"
 7.install node.je package request - "npm install request"
 8.update setting.js with "request:require('request')" inside functionGlobalContext: {}
