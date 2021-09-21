@@ -1,5 +1,3 @@
-# RMAD communication protocol between Nodes and Backend
-
 All communication between the RMAD nodes and the RMAD backend use the SmartmeshIP protocol. This protocol is documented in the [SmartMesh_IP_Mote_Serial_API_Guide](http://www.analog.com/media/en/reference-design-documentation/design-notes/SmartMesh_IP_Mote_Serial_API_Guide.pdf) and the [SmartMesh_IP_Manager_Serial_API_Guide](http://www.analog.com/media/en/reference-design-documentation/design-notes/smartmesh_ip_embedded_manager_api_guide.pdf).
 
 The RMAD backend communicates with the Manager through the serial_mux application.
