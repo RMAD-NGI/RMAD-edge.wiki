@@ -8,9 +8,9 @@
 
 5.install node.js
 
-6.install node-red - "npm install -g --unsafe-perm node-red"
+6.install node-red - "sudo npm install -g --unsafe-perm node-red"
 
-7.install node.je package request - "npm install request"
+7.install node.je package request - "sudo npm install -g request"
 
 8.update /usr/lib/node_modules/node-red/setting.js with "request:require('request')" inside functionGlobalContext: {}
 
