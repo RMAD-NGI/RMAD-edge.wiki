@@ -12,7 +12,7 @@
 
 7.install node.je package request - "npm install request"
 
-8.update setting.js with "request:require('request')" inside functionGlobalContext: {}
+8.update /usr/lib/node_modules/node-red/setting.js with "request:require('request')" inside functionGlobalContext: {}
 
 9.install node-red nodes:
  
