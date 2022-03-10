@@ -20,9 +20,9 @@
 	node-red-contrib-https
 	node-red-node-ui-table
 	node-red-contrib-multipart-stream-decoder
-     node-red-contrib-counter
-     node-red-contrib-deadmanswitch
-     node-red-contrib-http-request
+    node-red-contrib-counter
+    node-red-contrib-deadmanswitch
+    node-red-contrib-http-request
 
 10.install node-red flow: RMAD gateway - Vmanager script
 
